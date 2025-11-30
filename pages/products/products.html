@@ -1,0 +1,153 @@
+<section class="products-page">
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Products</h1>
+            <p class="page-description">
+                Discover our wide range of health and wellness products, from prescription medications to over-the-counter solutions.
+            </p>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <div class="products-section">
+        <div class="container">
+            <!-- Filters and Search -->
+            <div class="products-controls">
+                <div class="search-control">
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="products-search" placeholder="Search products..." class="form-control">
+                    </div>
+                </div>
+
+                <div class="filter-controls">
+                    <select id="category-filter" class="form-control">
+                        <option value="">All Categories</option>
+                        <option value="prescription">Prescription Medications</option>
+                        <option value="otc">Over-the-Counter</option>
+                        <option value="vitamins">Vitamins & Supplements</option>
+                        <option value="personal-care">Personal Care</option>
+                        <option value="medical-devices">Medical Devices</option>
+                        <option value="first-aid">First Aid</option>
+                    </select>
+
+                    <select id="sort-by" class="form-control">
+                        <option value="name">Sort by Name</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-container">
+                <!-- Sidebar Filters -->
+                <aside class="products-sidebar">
+                    <div class="sidebar-section">
+                        <h3>Categories</h3>
+                        <div class="category-filters">
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="prescription">
+                                <span class="checkmark"></span>
+                                Prescription Medications
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="otc">
+                                <span class="checkmark"></span>
+                                Over-the-Counter
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="vitamins">
+                                <span class="checkmark"></span>
+                                Vitamins & Supplements
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="personal-care">
+                                <span class="checkmark"></span>
+                                Personal Care
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="medical-devices">
+                                <span class="checkmark"></span>
+                                Medical Devices
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="first-aid">
+                                <span class="checkmark"></span>
+                                First Aid
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Price Range</h3>
+                        <div class="price-filter">
+                            <div class="price-inputs">
+                                <input type="number" id="min-price" placeholder="Min" class="form-control">
+                                <span>to</span>
+                                <input type="number" id="max-price" placeholder="Max" class="form-control">
+                            </div>
+                            <button class="btn btn-outline btn-sm" id="apply-price-filter">Apply</button>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-section">
+                        <h3>Availability</h3>
+                        <label class="filter-option">
+                            <input type="checkbox" id="in-stock-only">
+                            <span class="checkmark"></span>
+                            In Stock Only
+                        </label>
+                    </div>
+                </aside>
+
+                <!-- Main Products Area -->
+                <main class="products-main">
+                    <div class="products-header">
+                        <div class="results-count">
+                            Showing <span id="results-count">0</span> products
+                        </div>
+                        <div class="view-controls">
+                            <button class="view-btn active" data-view="grid">
+                                <i class="fas fa-th"></i>
+                            </button>
+                            <button class="view-btn" data-view="list">
+                                <i class="fas fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="products-grid" id="products-grid" data-view="grid">
+                        <!-- Products will be loaded here dynamically -->
+                        <div class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p>Loading products...</p>
+                        </div>
+                    </div>
+
+                    <!-- Load More Button -->
+                    <div class="load-more-section">
+                        <button class="btn btn-outline" id="load-more-btn">
+                            Load More Products
+                        </button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div id="quick-view-modal" class="modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h3>Product Details</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body" id="quick-view-content">
+                <!-- Quick view content will be loaded here -->
+            </div>
+        </div>
+    </div>
+</section>

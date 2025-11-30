@@ -1,0 +1,121 @@
+<link rel="stylesheet" href="pages/home/home.css">
+<section class="home-page">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Your Health, Our Priority</h1>
+                    <p class="hero-description">
+                        Modern pharmacy care with personalized service. Get your medications delivered, 
+                        consult with our pharmacists, and manage your health easily.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg" onclick="app.loadPage('prescriptions')">
+                            <i class="fas fa-prescription-bottle"></i>
+                            Refill Prescription
+                        </button>
+                        <button class="btn btn-outline btn-lg" onclick="app.loadPage('products')">
+                            <i class="fas fa-shopping-bag"></i>
+                            Shop Products
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="floating-cards">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-truck"></i>
+                            <span>Free Delivery</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-clock"></i>
+                            <span>24/7 Support</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>HIPAA Secure</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions-section">
+        <div class="container">
+            <h2 class="section-title">Quick Actions</h2>
+            <div class="quick-actions-grid">
+                <div class="quick-action-card" onclick="app.loadPage('prescriptions')">
+                    <div class="action-icon">
+                        <i class="fas fa-prescription-bottle-alt"></i>
+                    </div>
+                    <h3>Refill Prescription</h3>
+                    <p>Quick and easy prescription refills</p>
+                </div>
+                
+                <div class="quick-action-card" onclick="app.loadPage('prescriptions')">
+                    <div class="action-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Transfer Rx</h3>
+                    <p>Switch to MediCare+ easily</p>
+                </div>
+                
+                <div class="quick-action-card" onclick="app.loadPage('products')">
+                    <div class="action-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Shop Products</h3>
+                    <p>Health and wellness products</p>
+                </div>
+                
+                <div class="quick-action-card" onclick="initChat()">
+                    <div class="action-icon">
+                        <i class="fas fa-comment-medical"></i>
+                    </div>
+                    <h3>Chat with Pharmacist</h3>
+                    <p>Get expert advice</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products-section">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- Product cards will be loaded dynamically -->
+                <div class="spinner"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Tools -->
+    <section class="health-tools-section">
+        <div class="container">
+            <h2 class="section-title">Health Tools</h2>
+            <div class="tools-grid">
+                <div class="tool-card" onclick="openBMICalculator()">
+                    <h3>BMI Calculator</h3>
+                    <p>Calculate your Body Mass Index</p>
+                    <i class="fas fa-calculator"></i>
+                </div>
+                
+                <div class="tool-card" onclick="openDosageCalculator()">
+                    <h3>Dosage Calculator</h3>
+                    <p>Calculate proper medication dosage</p>
+                    <i class="fas fa-pills"></i>
+                </div>
+                
+                <div class="tool-card" onclick="openInteractionChecker()">
+                    <h3>Drug Interactions</h3>
+                    <p>Check medication interactions</p>
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+</section>
+<script src="pages/home/home.js"></script>

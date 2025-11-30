@@ -1,0 +1,40 @@
+<div class="health-tool-card" data-tool-id="{{id}}">
+    <div class="tool-header">
+        <div class="tool-icon">
+            <i class="{{icon}}"></i>
+        </div>
+        <div class="tool-info">
+            <h3 class="tool-title">{{title}}</h3>
+            <p class="tool-description">{{description}}</p>
+        </div>
+    </div>
+    
+    <div class="tool-meta">
+        <span class="tool-time">
+            <i class="fas fa-clock"></i>
+            {{time}} min
+        </span>
+        <span class="tool-difficulty {{difficulty}}">
+            {{difficultyText}}
+        </span>
+    </div>
+    
+    <div class="tool-content" id="tool-content-{{id}}">
+        <!-- Tool-specific content will be loaded here -->
+    </div>
+    
+    <div class="tool-actions">
+        <button class="btn btn-primary use-tool-btn" data-tool-id="{{id}}">
+            <i class="fas fa-play-circle"></i>
+            Use Tool
+        </button>
+        <button class="btn btn-outline save-tool-btn" data-tool-id="{{id}}">
+            <i class="fas fa-bookmark"></i>
+            Save
+        </button>
+    </div>
+    
+    <div class="tool-results" id="tool-results-{{id}}" style="display: none;">
+        <!-- Results will be displayed here -->
+    </div>
+</div>

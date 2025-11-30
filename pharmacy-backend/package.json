@@ -1,0 +1,37 @@
+{
+  "name": "OneStop-pharmacy-backend",
+  "version": "1.0.0",
+  "description": "One Stop+ Pharmacy Management System Backend",
+  "main": "public/index.php",
+  "scripts": {
+    "start": "php -S localhost:8000 -t public",
+    "dev": "php -S localhost:8000 -t public",
+    "test": "phpunit",
+    "migrate": "php migrations/migrate.php",
+    "seed": "php migrations/seed.php",
+    "lint": "phpcs --standard=PSR12 app/",
+    "fix": "phpcbf --standard=PSR12 app/",
+    "build": "composer install --no-dev --optimize-autoloader"
+  },
+  "keywords": [
+    "pharmacy",
+    "healthcare",
+    "prescription",
+    "medicine",
+    "api"
+  ],
+  "author": "MediCare+ Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.0",
+    "font-awesome": "^4.7.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "sass": "^1.63.0"
+  }
+}

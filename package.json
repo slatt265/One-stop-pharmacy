@@ -1,0 +1,44 @@
+{
+  "name": "medicare-plus-pharmacy",
+  "version": "1.0.0",
+  "description": "Modern pharmacy website with patient portal and e-commerce",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=index.html",
+    "build": "npm run build:css && npm run build:js",
+    "build:css": "postcss styles/**/*.css -d dist/css",
+    "build:js": "webpack --mode=production",
+    "lint": "eslint scripts/**/*.js",
+    "lint:fix": "eslint scripts/**/*.js --fix",
+    "preview": "live-server --port=3000 --open=dist/index.html",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "keywords": [
+    "pharmacy",
+    "healthcare",
+    "e-commerce",
+    "patient-portal",
+    "medical"
+  ],
+  "author": "MediCare+ Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "eslint": "^8.0.0",
+    "postcss": "^8.4.0",
+    "postcss-cli": "^10.0.0",
+    "autoprefixer": "^10.4.0",
+    "cssnano": "^5.1.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^5.0.0",
+    "babel-loader": "^9.0.0",
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "gh-pages": "^5.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

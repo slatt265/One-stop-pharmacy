@@ -1,0 +1,508 @@
+/* Health Tool Card Component */
+.health-tool-card {
+    background: var(--white);
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius-xl);
+    padding: var(--space-lg);
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.health-tool-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.05), transparent);
+    transition: left var(--transition-slow);
+}
+
+.health-tool-card:hover::before {
+    left: 100%;
+}
+
+.health-tool-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+    box-shadow: var(--shadow-lg);
+}
+
+.health-tool-card.active {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+/* Tool Header */
+.tool-header {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-md);
+    margin-bottom: var(--space-md);
+}
+
+.tool-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.tool-icon i {
+    font-size: 1.5rem;
+    color: var(--white);
+}
+
+.tool-info {
+    flex: 1;
+}
+
+.tool-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    color: var(--dark);
+    line-height: 1.3;
+}
+
+.tool-description {
+    color: var(--gray-600);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Tool Meta */
+.tool-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.tool-time {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: var(--gray-600);
+    font-size: 0.875rem;
+}
+
+.tool-time i {
+    color: var(--gray-500);
+}
+
+.tool-difficulty {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.tool-difficulty.easy {
+    background: var(--success);
+    color: var(--white);
+}
+
+.tool-difficulty.medium {
+    background: var(--warning);
+    color: var(--dark);
+}
+
+.tool-difficulty.hard {
+    background: var(--danger);
+    color: var(--white);
+}
+
+/* Tool Content */
+.tool-content {
+    margin-bottom: var(--space-lg);
+}
+
+.tool-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--gray-700);
+    font-size: 0.875rem;
+}
+
+.form-control {
+    padding: 0.75rem;
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.form-control.error {
+    border-color: var(--danger);
+}
+
+.form-hint {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+    margin-top: 2px;
+}
+
+/* Tool Actions */
+.tool-actions {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.tool-actions .btn {
+    flex: 1;
+}
+
+/* Tool Results */
+.tool-results {
+    background: var(--gray-50);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    margin-top: var(--space-lg);
+    animation: slideDown 0.3s ease;
+}
+
+.result-header {
+    text-align: center;
+    margin-bottom: var(--space-lg);
+}
+
+.result-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: var(--space-sm);
+}
+
+.result-category {
+    padding: 8px 16px;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.result-category.underweight {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.result-category.normal {
+    background: #e8f5e8;
+    color: #2e7d32;
+}
+
+.result-category.overweight {
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.result-category.obese {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.result-description {
+    text-align: center;
+    color: var(--gray-600);
+    margin-bottom: var(--space-lg);
+}
+
+.result-chart {
+    margin: var(--space-lg) 0;
+}
+
+.chart-scale {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.chart-range {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.chart-range.underweight {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.chart-range.normal {
+    background: #e8f5e8;
+    color: #2e7d32;
+}
+
+.chart-range.overweight {
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.chart-range.obese {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.result-recommendations {
+    background: var(--white);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--primary);
+}
+
+.result-recommendations h4 {
+    color: var(--dark);
+    margin-bottom: var(--space-sm);
+}
+
+.result-recommendations ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.result-recommendations li {
+    padding: var(--space-xs) 0;
+    border-bottom: 1px solid var(--gray-100);
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+}
+
+.result-recommendations li:last-child {
+    border-bottom: none;
+}
+
+.result-recommendations li i {
+    color: var(--success);
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+/* BMI Calculator Specific */
+.bmi-calculator .input-group {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.bmi-calculator .input-group .form-control {
+    flex: 1;
+}
+
+/* Dosage Calculator Specific */
+.dosage-calculator .age-weight-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+/* Interaction Checker Specific */
+.interaction-checker .medication-input {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.interaction-checker .medication-input .form-control {
+    flex: 1;
+}
+
+.medication-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+.medication-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-sm);
+    background: var(--gray-50);
+    border-radius: var(--radius-md);
+}
+
+.medication-name {
+    font-weight: 500;
+}
+
+.remove-medication {
+    background: none;
+    border: none;
+    color: var(--danger);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: var(--radius-sm);
+}
+
+.remove-medication:hover {
+    background: var(--danger);
+    color: var(--white);
+}
+
+/* Symptom Checker Specific */
+.symptom-checker .symptom-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--space-sm);
+}
+
+.symptom-category {
+    padding: var(--space-sm);
+    background: var(--gray-50);
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: center;
+}
+
+.symptom-category:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.symptom-category.selected {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--white);
+}
+
+.symptom-category i {
+    font-size: 1.5rem;
+    margin-bottom: var(--space-xs);
+    display: block;
+}
+
+/* Tool States */
+.tool-loading {
+    text-align: center;
+    padding: var(--space-xl);
+    color: var(--gray-600);
+}
+
+.tool-loading .spinner {
+    margin: 0 auto var(--space-md);
+}
+
+.tool-error {
+    text-align: center;
+    padding: var(--space-lg);
+    background: var(--danger);
+    color: var(--white);
+    border-radius: var(--radius-md);
+}
+
+.tool-error i {
+    font-size: 2rem;
+    margin-bottom: var(--space-sm);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .health-tool-card {
+        padding: var(--space-md);
+    }
+
+    .tool-header {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-sm);
+    }
+
+    .tool-icon {
+        align-self: center;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .tool-actions {
+        flex-direction: column;
+    }
+
+    .bmi-calculator .input-group {
+        flex-direction: column;
+    }
+
+    .dosage-calculator .age-weight-group {
+        grid-template-columns: 1fr;
+    }
+
+    .symptom-checker .symptom-categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .health-tool-card {
+        padding: var(--space-sm);
+    }
+
+    .tool-meta {
+        flex-direction: column;
+        gap: var(--space-sm);
+        align-items: flex-start;
+    }
+
+    .symptom-checker .symptom-categories {
+        grid-template-columns: 1fr;
+    }
+
+    .result-value {
+        font-size: 2rem;
+    }
+}
+
+/* Animation for tool activation */
+@keyframes toolActivate {
+    0% {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.tool-content.activated {
+    animation: toolActivate 0.3s ease;
+}

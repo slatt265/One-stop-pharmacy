@@ -1,0 +1,81 @@
+<!-- components/chat-widget/chat-widget.html -->
+<!-- Link to chat widget CSS -->
+<link rel="stylesheet" href="components/chat-widget/chat-widget.css">
+<div class="chat-widget" id="chat-widget">
+    <!-- Chat Toggle Button -->
+    <button class="chat-toggle" id="chat-toggle">
+        <i class="fas fa-comment-medical"></i>
+        <span class="chat-badge" id="chat-badge">1</span>
+    </button>
+
+    <!-- Chat Window -->
+    <div class="chat-window" id="chat-window">
+        <!-- Chat Header -->
+        <div class="chat-header">
+            <div class="chat-pharmacist-info">
+                <div class="pharmacist-avatar">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <div class="pharmacist-details">
+                    <h4>Pharmacist Chat</h4>
+                    <span class="status online">Online</span>
+                </div>
+            </div>
+            <button class="chat-close" id="chat-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chat-messages">
+            <!-- System Message -->
+            <div class="message system">
+                <div class="message-content">
+                    <p>You're now chatting with a licensed pharmacist. This service is for informational purposes only. For medical emergencies, call 911.</p>
+                </div>
+            </div>
+
+            <!-- Pharmacist Message -->
+            <div class="message pharmacist">
+                <div class="message-avatar">
+                    <i class="fas fa-user-md"></i>
+                </div>
+                <div class="message-content">
+                    <p>Hello! I'm Sarah, your MediCare+ pharmacist. How can I help you today?</p>
+                    <span class="message-time">Just now</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Questions -->
+        <div class="quick-questions" id="quick-questions">
+            <button class="quick-question" data-question="Can I take this medication with food?">
+                Food interactions?
+            </button>
+            <button class="quick-question" data-question="What are the side effects of this medication?">
+                Side effects?
+            </button>
+            <button class="quick-question" data-question="When is the best time to take this medication?">
+                Best time to take?
+            </button>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <input type="text" 
+                       class="chat-input" 
+                       id="chat-input"
+                       placeholder="Type your question here..."
+                       maxlength="500">
+                <button class="chat-send" id="chat-send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="chat-disclaimer">
+                <small>By using this chat, you agree to our <a href="#privacy">Privacy Policy</a></small>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="components/chat-widget/chat-widget.js"></script>

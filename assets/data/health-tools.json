@@ -1,0 +1,130 @@
+{
+  "healthTools": [
+    {
+      "id": "bmi-calculator",
+      "title": "BMI Calculator",
+      "description": "Calculate your Body Mass Index and learn about healthy weight ranges.",
+      "icon": "fas fa-weight-scale",
+      "time": 2,
+      "difficulty": "easy",
+      "category": "fitness",
+      "tags": ["weight", "health", "fitness", "calculator"],
+      "featured": true
+    },
+    {
+      "id": "dosage-calculator",
+      "title": "Dosage Calculator",
+      "description": "Calculate proper medication dosage based on weight and age.",
+      "icon": "fas fa-pills",
+      "time": 3,
+      "difficulty": "medium",
+      "category": "medication",
+      "tags": ["dosage", "medication", "safety", "calculator"],
+      "featured": true
+    },
+    {
+      "id": "interaction-checker",
+      "title": "Drug Interaction Checker",
+      "description": "Check potential interactions between your medications.",
+      "icon": "fas fa-exclamation-triangle",
+      "time": 5,
+      "difficulty": "medium",
+      "category": "medication",
+      "tags": ["interactions", "safety", "medication", "checker"],
+      "featured": true
+    },
+    {
+      "id": "symptom-checker",
+      "title": "Symptom Checker",
+      "description": "Understand your symptoms and when to seek medical attention.",
+      "icon": "fas fa-stethoscope",
+      "time": 5,
+      "difficulty": "easy",
+      "category": "symptoms",
+      "tags": ["symptoms", "health", "assessment", "checker"],
+      "featured": true
+    },
+    {
+      "id": "calorie-counter",
+      "title": "Calorie Counter",
+      "description": "Track your daily calorie intake and nutritional information.",
+      "icon": "fas fa-apple-alt",
+      "time": 8,
+      "difficulty": "medium",
+      "category": "nutrition",
+      "tags": ["calories", "nutrition", "diet", "tracking"],
+      "featured": false
+    },
+    {
+      "id": "water-intake",
+      "title": "Water Intake Calculator",
+      "description": "Calculate your recommended daily water intake based on activity level.",
+      "icon": "fas fa-tint",
+      "time": 2,
+      "difficulty": "easy",
+      "category": "hydration",
+      "tags": ["water", "hydration", "health", "calculator"],
+      "featured": false
+    },
+    {
+      "id": "heart-rate",
+      "title": "Heart Rate Zone Calculator",
+      "description": "Calculate your target heart rate zones for optimal exercise.",
+      "icon": "fas fa-heartbeat",
+      "time": 3,
+      "difficulty": "medium",
+      "category": "fitness",
+      "tags": ["heart rate", "exercise", "fitness", "calculator"],
+      "featured": false
+    },
+    {
+      "id": "pregnancy-tracker",
+      "title": "Pregnancy Due Date Calculator",
+      "description": "Calculate your estimated due date and track pregnancy milestones.",
+      "icon": "fas fa-baby",
+      "time": 2,
+      "difficulty": "easy",
+      "category": "pregnancy",
+      "tags": ["pregnancy", "due date", "tracking", "calculator"],
+      "featured": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "fitness",
+      "name": "Fitness & Weight",
+      "description": "Tools for fitness tracking and weight management",
+      "icon": "fas fa-running"
+    },
+    {
+      "id": "medication",
+      "name": "Medication Safety",
+      "description": "Tools for medication management and safety",
+      "icon": "fas fa-pills"
+    },
+    {
+      "id": "symptoms",
+      "name": "Symptom Assessment",
+      "description": "Tools for understanding and tracking symptoms",
+      "icon": "fas fa-stethoscope"
+    },
+    {
+      "id": "nutrition",
+      "name": "Nutrition & Diet",
+      "description": "Tools for nutritional tracking and diet planning",
+      "icon": "fas fa-apple-alt"
+    },
+    {
+      "id": "hydration",
+      "name": "Hydration",
+      "description": "Tools for tracking water intake and hydration",
+      "icon": "fas fa-tint"
+    },
+    {
+      "id": "pregnancy",
+      "name": "Pregnancy",
+      "description": "Tools for pregnancy tracking and planning",
+      "icon": "fas fa-baby"
+    }
+  ]
+}

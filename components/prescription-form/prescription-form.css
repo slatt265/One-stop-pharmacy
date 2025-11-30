@@ -1,0 +1,701 @@
+/* Prescription Form Component */
+.prescription-form-container {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+}
+
+.prescription-form {
+    padding: var(--space-xl);
+}
+
+/* Form Header */
+.form-header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-lg);
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.form-title {
+    color: var(--dark);
+    margin-bottom: var(--space-sm);
+    font-size: 1.75rem;
+}
+
+.form-description {
+    color: var(--gray-600);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Progress Steps */
+.form-progress {
+    margin-bottom: var(--space-2xl);
+}
+
+.progress-steps {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+.progress-steps::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--gray-300);
+    z-index: 1;
+}
+
+.progress-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    flex: 1;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--gray-300);
+    border-radius: 50%;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: var(--gray-500);
+    margin-bottom: var(--space-sm);
+    transition: all var(--transition-normal);
+}
+
+.progress-step.active .step-number {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--white);
+}
+
+.progress-step.completed .step-number {
+    border-color: var(--success);
+    background: var(--success);
+    color: var(--white);
+}
+
+.step-label {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    font-weight: 500;
+    text-align: center;
+}
+
+.progress-step.active .step-label {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.progress-step.completed .step-label {
+    color: var(--success);
+}
+
+/* Form Steps */
+.form-steps {
+    min-height: 300px;
+}
+
+.form-step {
+    animation: slideInRight 0.3s ease;
+}
+
+.form-step.leaving {
+    animation: slideOutLeft 0.3s ease;
+}
+
+.form-section {
+    margin-bottom: var(--space-xl);
+    padding: var(--space-lg);
+    background: var(--gray-50);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary);
+}
+
+.form-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-header {
+    margin-bottom: var(--space-lg);
+}
+
+.section-title {
+    color: var(--dark);
+    margin-bottom: var(--space-xs);
+    font-size: 1.25rem;
+}
+
+.section-description {
+    color: var(--gray-600);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Form Layout */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.form-group {
+    margin-bottom: var(--space-md);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: var(--space-xs);
+    font-weight: 600;
+    color: var(--gray-800);
+}
+
+.form-label .required {
+    color: var(--danger);
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+    background: var(--white);
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.form-control.error {
+    border-color: var(--danger);
+}
+
+.form-hint {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    margin-top: var(--space-xs);
+}
+
+.form-error {
+    color: var(--danger);
+    font-size: 0.875rem;
+    margin-top: var(--space-xs);
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+/* Checkbox and Radio Styles */
+.checkbox-group,
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.checkbox-item,
+.radio-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"],
+.radio-item input[type="radio"] {
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.checkbox-label,
+.radio-label {
+    font-weight: normal;
+    margin: 0;
+}
+
+/* File Upload Styles */
+.file-upload-area {
+    border: 2px dashed var(--gray-400);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2xl);
+    text-align: center;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    position: relative;
+}
+
+.file-upload-area:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.file-upload-area.dragover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.file-upload-icon {
+    font-size: 3rem;
+    color: var(--gray-400);
+    margin-bottom: var(--space-md);
+}
+
+.file-upload-area:hover .file-upload-icon {
+    color: var(--primary);
+}
+
+.file-upload-text h4 {
+    color: var(--dark);
+    margin-bottom: var(--space-sm);
+}
+
+.file-upload-text p {
+    color: var(--gray-600);
+    margin-bottom: var(--space-lg);
+}
+
+.file-input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.file-requirements {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    margin-top: var(--space-sm);
+}
+
+.uploaded-files {
+    margin-top: var(--space-lg);
+}
+
+.uploaded-file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-md);
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-sm);
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.file-icon {
+    color: var(--primary);
+    font-size: 1.25rem;
+}
+
+.file-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.file-name {
+    font-weight: 500;
+    color: var(--dark);
+}
+
+.file-size {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+}
+
+.file-actions {
+    display: flex;
+    gap: var(--space-xs);
+}
+
+.file-action {
+    background: none;
+    border: none;
+    padding: 4px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    color: var(--gray-600);
+    transition: all var(--transition-fast);
+}
+
+.file-action:hover {
+    background: var(--gray-100);
+}
+
+.file-remove:hover {
+    color: var(--danger);
+    background: var(--danger-light);
+}
+
+.file-preview:hover {
+    color: var(--primary);
+    background: var(--primary-light);
+}
+
+/* Delivery Options */
+.delivery-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-md);
+}
+
+.delivery-option {
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    text-align: center;
+}
+
+.delivery-option:hover {
+    border-color: var(--primary);
+    background: var(--primary-light);
+}
+
+.delivery-option.selected {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: var(--white);
+}
+
+.delivery-option.selected .option-icon,
+.delivery-option.selected .option-title,
+.delivery-option.selected .option-description {
+    color: var(--white);
+}
+
+.option-icon {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: var(--space-sm);
+}
+
+.option-title {
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    color: var(--dark);
+}
+
+.option-description {
+    color: var(--gray-600);
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+/* Insurance Information */
+.insurance-section {
+    background: var(--warning-light);
+    border-left-color: var(--warning);
+}
+
+.insurance-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.insurance-card {
+    background: var(--white);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--gray-200);
+}
+
+.insurance-provider {
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: var(--space-xs);
+}
+
+.insurance-details {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+}
+
+/* Review Step */
+.review-section {
+    background: var(--success-light);
+    border-left-color: var(--success);
+}
+
+.review-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: var(--space-md);
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.review-item:last-child {
+    border-bottom: none;
+}
+
+.review-label {
+    font-weight: 600;
+    color: var(--gray-700);
+    flex: 1;
+}
+
+.review-value {
+    flex: 2;
+    color: var(--gray-600);
+    text-align: right;
+}
+
+.review-edit {
+    background: none;
+    border: none;
+    color: var(--primary);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.875rem;
+    margin-left: var(--space-sm);
+}
+
+.review-edit:hover {
+    background: var(--primary-light);
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--space-2xl);
+    padding-top: var(--space-lg);
+    border-top: 1px solid var(--gray-200);
+}
+
+.form-actions .btn {
+    min-width: 120px;
+}
+
+/* Form Status */
+.form-status {
+    margin-top: var(--space-lg);
+    padding: var(--space-lg);
+    background: var(--primary-light);
+    border-radius: var(--radius-lg);
+    text-align: center;
+}
+
+.status-message {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* Success Modal */
+.form-success-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: var(--space-md);
+}
+
+.success-content {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    animation: slideUp 0.3s ease;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: var(--success);
+    margin-bottom: var(--space-lg);
+}
+
+.success-title {
+    color: var(--dark);
+    margin-bottom: var(--space-md);
+}
+
+.success-message {
+    color: var(--gray-600);
+    margin-bottom: var(--space-xl);
+    line-height: 1.5;
+}
+
+.success-actions {
+    display: flex;
+    gap: var(--space-md);
+    justify-content: center;
+}
+
+/* Prescription Type Specific Styles */
+.prescription-refill .form-section {
+    border-left-color: var(--primary);
+}
+
+.prescription-transfer .form-section {
+    border-left-color: var(--secondary);
+}
+
+.prescription-upload .form-section {
+    border-left-color: var(--accent);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .prescription-form {
+        padding: var(--space-lg);
+    }
+
+    .progress-steps {
+        flex-direction: column;
+        gap: var(--space-md);
+        align-items: flex-start;
+    }
+
+    .progress-steps::before {
+        display: none;
+    }
+
+    .progress-step {
+        flex-direction: row;
+        width: 100%;
+        gap: var(--space-md);
+    }
+
+    .step-number {
+        margin-bottom: 0;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+
+    .insurance-info {
+        grid-template-columns: 1fr;
+    }
+
+    .delivery-options {
+        grid-template-columns: 1fr;
+    }
+
+    .success-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .prescription-form {
+        padding: var(--space-md);
+    }
+
+    .form-section {
+        padding: var(--space-md);
+    }
+
+    .file-upload-area {
+        padding: var(--space-xl);
+    }
+
+    .uploaded-file {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--space-sm);
+    }
+
+    .file-actions {
+        align-self: flex-end;
+    }
+}
+
+/* Animations */
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideOutLeft {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Print Styles */
+@media print {
+    .prescription-form-container {
+        box-shadow: none;
+        border: 1px solid var(--gray-300);
+    }
+
+    .form-actions,
+    .form-progress,
+    .form-success-modal {
+        display: none !important;
+    }
+}

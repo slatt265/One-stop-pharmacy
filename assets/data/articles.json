@@ -1,0 +1,58 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "title": "Understanding Blood Pressure Medications",
+      "category": "medication",
+      "author": "Dr. Sarah Chen",
+      "publishDate": "2024-01-15",
+      "readTime": "5 min",
+      "image": "bp-meds.jpg",
+      "excerpt": "Learn about different types of blood pressure medications and how they work to keep your heart healthy.",
+      "content": {
+        "sections": [
+          {
+            "title": "Introduction",
+            "content": "Blood pressure medications are crucial for managing hypertension and preventing serious health complications. Understanding how they work can help you make informed decisions about your treatment."
+          },
+          {
+            "title": "Types of Blood Pressure Medications",
+            "content": "There are several classes of blood pressure medications, each working in different ways to lower blood pressure..."
+          }
+        ],
+        "keyPoints": [
+          "ACE inhibitors help relax blood vessels",
+          "Beta blockers reduce heart rate and output",
+          "Diuretics help remove excess sodium and water"
+        ]
+      },
+      "tags": ["hypertension", "heart health", "medication guide"],
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Managing Diabetes: A Comprehensive Guide",
+      "category": "conditions",
+      "author": "Dr. Michael Rodriguez",
+      "publishDate": "2024-01-10",
+      "readTime": "8 min",
+      "image": "diabetes-guide.jpg",
+      "excerpt": "Essential tips for managing diabetes through medication, diet, and lifestyle changes.",
+      "content": {
+        "sections": [
+          {
+            "title": "Understanding Diabetes",
+            "content": "Diabetes is a chronic condition that affects how your body processes blood sugar. Proper management is key to preventing complications."
+          }
+        ],
+        "keyPoints": [
+          "Monitor blood sugar regularly",
+          "Follow a balanced diet",
+          "Take medications as prescribed"
+        ]
+      },
+      "tags": ["diabetes", "chronic conditions", "management"],
+      "featured": true
+    }
+  ]
+}

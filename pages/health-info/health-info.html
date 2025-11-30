@@ -1,0 +1,249 @@
+<section class="health-info-page">
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Health Information</h1>
+            <p class="page-description">
+                Trusted health resources, medication guides, and wellness tips from our licensed pharmacists.
+            </p>
+        </div>
+    </div>
+
+    <!-- Health Tools Section -->
+    <div class="health-tools-section">
+        <div class="container">
+            <h2 class="section-title">Interactive Health Tools</h2>
+            <div class="tools-grid">
+                <div class="tool-card large" onclick="healthInfoPage.openBMICalculator()">
+                    <div class="tool-icon">
+                        <i class="fas fa-weight-scale"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h3>BMI Calculator</h3>
+                        <p>Calculate your Body Mass Index and learn about healthy weight ranges.</p>
+                        <div class="tool-meta">
+                            <span class="tool-time"><i class="fas fa-clock"></i> 2 min</span>
+                            <span class="tool-difficulty easy">Easy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-card large" onclick="healthInfoPage.openDosageCalculator()">
+                    <div class="tool-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h3>Dosage Calculator</h3>
+                        <p>Calculate proper medication dosage based on weight and age.</p>
+                        <div class="tool-meta">
+                            <span class="tool-time"><i class="fas fa-clock"></i> 3 min</span>
+                            <span class="tool-difficulty medium">Medium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-card large" onclick="healthInfoPage.openInteractionChecker()">
+                    <div class="tool-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h3>Drug Interaction Checker</h3>
+                        <p>Check potential interactions between your medications.</p>
+                        <div class="tool-meta">
+                            <span class="tool-time"><i class="fas fa-clock"></i> 5 min</span>
+                            <span class="tool-difficulty medium">Medium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-card large" onclick="healthInfoPage.openSymptomChecker()">
+                    <div class="tool-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <div class="tool-content">
+                        <h3>Symptom Checker</h3>
+                        <p>Understand your symptoms and when to seek medical attention.</p>
+                        <div class="tool-meta">
+                            <span class="tool-time"><i class="fas fa-clock"></i> 5 min</span>
+                            <span class="tool-difficulty easy">Easy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Health Articles Section -->
+    <div class="health-articles-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Health Articles & Guides</h2>
+                <div class="article-filters">
+                    <select class="form-control" id="category-filter">
+                        <option value="">All Categories</option>
+                        <option value="medication">Medication Guides</option>
+                        <option value="wellness">Wellness & Prevention</option>
+                        <option value="conditions">Health Conditions</option>
+                        <option value="nutrition">Nutrition & Diet</option>
+                        <option value="mental-health">Mental Health</option>
+                    </select>
+                    <div class="search-articles">
+                        <input type="text" id="article-search" placeholder="Search articles..." class="form-control">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="articles-grid" id="articles-grid">
+                <!-- Articles will be loaded dynamically -->
+                <div class="loading-spinner">
+                    <div class="spinner"></div>
+                    <p>Loading health articles...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Drug Database Section -->
+    <div class="drug-database-section">
+        <div class="container">
+            <h2 class="section-title">Medication Database</h2>
+            <div class="database-search">
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="drug-search" placeholder="Search medications by name..." class="form-control">
+                    <button class="btn btn-primary" onclick="healthInfoPage.searchDrugs()">
+                        Search
+                    </button>
+                </div>
+            </div>
+
+            <div class="database-results" id="drug-results">
+                <div class="placeholder-state">
+                    <i class="fas fa-pills"></i>
+                    <h3>Search for Medication Information</h3>
+                    <p>Enter a medication name to get detailed information about uses, side effects, and precautions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Health Resources Section -->
+    <div class="health-resources-section">
+        <div class="container">
+            <h2 class="section-title">Additional Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-prescription"></i>
+                    </div>
+                    <h3>Medication Guides</h3>
+                    <p>Detailed guides for common prescription and over-the-counter medications.</p>
+                    <a href="#" class="resource-link">Browse Guides</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <h3>First Aid Resources</h3>
+                    <p>Essential first aid information and emergency preparedness guides.</p>
+                    <a href="#" class="resource-link">Learn More</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-heart-pulse"></i>
+                    </div>
+                    <h3>Chronic Conditions</h3>
+                    <p>Management guides for diabetes, hypertension, and other chronic conditions.</p>
+                    <a href="#" class="resource-link">Explore Resources</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Pediatric Health</h3>
+                    <p>Child-specific medication information and health tips for parents.</p>
+                    <a href="#" class="resource-link">View Resources</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Senior Health</h3>
+                    <p>Health information and medication management for older adults.</p>
+                    <a href="#" class="resource-link">Learn More</a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Immunizations</h3>
+                    <p>Vaccine information, schedules, and immunization resources.</p>
+                    <a href="#" class="resource-link">View Schedule</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BMI Calculator Modal -->
+    <div id="bmi-modal" class="modal">
+        <div class="modal-content modal-md">
+            <div class="modal-header">
+                <h3>BMI Calculator</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="bmi-calculator">
+                    <div class="calculator-form">
+                        <div class="form-group">
+                            <label class="form-label">Height</label>
+                            <div class="input-group">
+                                <input type="number" id="height-feet" class="form-control" placeholder="Feet" min="0" max="8">
+                                <input type="number" id="height-inches" class="form-control" placeholder="Inches" min="0" max="11">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Weight</label>
+                            <div class="input-group">
+                                <input type="number" id="weight-pounds" class="form-control" placeholder="Pounds" min="0" max="1000">
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="healthInfoPage.calculateBMI()">
+                            Calculate BMI
+                        </button>
+                    </div>
+
+                    <div class="calculator-results" id="bmi-results" style="display: none;">
+                        <div class="bmi-result">
+                            <h4>Your BMI: <span id="bmi-value"></span></h4>
+                            <div class="bmi-category" id="bmi-category"></div>
+                        </div>
+                        <div class="bmi-chart">
+                            <div class="bmi-range underweight">
+                                <span>Underweight</span>
+                                <span>&lt; 18.5</span>
+                            </div>
+                            <div class="bmi-range normal">
+                                <span>Normal</span>
+                                <span>18.5 - 24.9</span>
+                            </div>
+                            <div class="bmi-range overweight">
+                                <span>Overweight</span>
+                                <span>25 - 29.9</span>
+                            </div>
+                            <div class="bmi-range obese">
+                                <span>Obese</span>
+                                <span>30+</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

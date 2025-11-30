@@ -1,0 +1,254 @@
+/* Product Card Component */
+.product-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: all var(--transition-normal);
+    position: relative;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-light);
+}
+
+/* Product Badges */
+.product-badge {
+    position: absolute;
+    top: var(--space-sm);
+    left: var(--space-sm);
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    z-index: 2;
+}
+
+.product-badge.prescription {
+    background: var(--danger);
+    color: var(--white);
+}
+
+.product-badge.sale {
+    background: var(--accent);
+    color: var(--white);
+}
+
+.product-badge.out-of-stock {
+    background: var(--gray-500);
+    color: var(--white);
+}
+
+/* Product Image */
+.product-image {
+    width: 100%;
+    height: 200px;
+    background: var(--gray-100);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-normal);
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* Product Info */
+.product-info {
+    padding: var(--space-md);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-name {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+    color: var(--dark);
+    line-height: 1.3;
+}
+
+.product-category {
+    color: var(--gray-600);
+    font-size: 0.875rem;
+    margin-bottom: var(--space-sm);
+    text-transform: capitalize;
+}
+
+.product-description {
+    color: var(--gray-600);
+    font-size: 0.875rem;
+    line-height: 1.4;
+    margin-bottom: var(--space-md);
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Product Price */
+.product-price {
+    margin-bottom: var(--space-md);
+}
+
+.original-price {
+    font-size: 1rem;
+    color: var(--gray-500);
+    text-decoration: line-through;
+    margin-right: var(--space-xs);
+}
+
+.current-price {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* Product Actions */
+.product-actions {
+    display: flex;
+    gap: var(--space-sm);
+    margin-top: auto;
+}
+
+.product-actions .btn {
+    flex: 1;
+    white-space: nowrap;
+}
+
+/* Product Rating */
+.product-rating {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-sm);
+}
+
+.rating-stars {
+    display: flex;
+    gap: 2px;
+}
+
+.rating-star {
+    color: var(--gray-300);
+    font-size: 0.875rem;
+}
+
+.rating-star.filled {
+    color: var(--accent);
+}
+
+.rating-value {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+}
+
+.review-count {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+}
+
+/* Product Meta */
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-sm);
+    font-size: 0.875rem;
+}
+
+.stock-status {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.stock-status.in-stock {
+    color: var(--success);
+}
+
+.stock-status.low-stock {
+    color: var(--warning);
+}
+
+.stock-status.out-of-stock {
+    color: var(--danger);
+}
+
+.shipping-info {
+    color: var(--gray-600);
+}
+
+/* Product Card Variations */
+.product-card-horizontal {
+    flex-direction: row;
+}
+
+.product-card-horizontal .product-image {
+    width: 120px;
+    height: 120px;
+    flex-shrink: 0;
+}
+
+.product-card-horizontal .product-info {
+    padding: var(--space-sm);
+}
+
+.product-card-compact {
+    padding: var(--space-sm);
+}
+
+.product-card-compact .product-image {
+    height: 120px;
+}
+
+.product-card-compact .product-info {
+    padding: var(--space-sm) 0 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .product-actions {
+        flex-direction: column;
+    }
+
+    .product-card-horizontal {
+        flex-direction: column;
+    }
+
+    .product-card-horizontal .product-image {
+        width: 100%;
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-image {
+        height: 150px;
+    }
+
+    .product-name {
+        font-size: 1rem;
+    }
+
+    .current-price {
+        font-size: 1.125rem;
+    }
+}

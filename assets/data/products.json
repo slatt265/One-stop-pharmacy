@@ -1,0 +1,186 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Vitamin D3 1000IU",
+      "genericName": "Cholecalciferol",
+      "category": "vitamins",
+      "subcategory": "vitamin-d",
+      "price": 12.99,
+      "originalPrice": 15.99,
+      "image": "vitamin-d3.jpg",
+      "inStock": true,
+      "stockQuantity": 45,
+      "description": "High-quality Vitamin D3 supplements for bone health and immune support. Each softgel contains 1000IU of Vitamin D3 to help maintain strong bones and support immune function.",
+      "features": [
+        "Supports bone health",
+        "Boosts immune system",
+        "Easy-to-swallow softgels",
+        "Third-party tested for purity"
+      ],
+      "dosage": "Take one softgel daily with a meal",
+      "warnings": [
+        "Keep out of reach of children",
+        "Consult healthcare provider if pregnant or nursing"
+      ],
+      "isPrescription": false,
+      "onSale": true,
+      "rating": 4.5,
+      "reviewCount": 128,
+      "sku": "VIT-D3-1000"
+    },
+    {
+      "id": 2,
+      "name": "Blood Pressure Monitor",
+      "genericName": null,
+      "category": "medical-devices",
+      "subcategory": "monitors",
+      "price": 49.99,
+      "originalPrice": 59.99,
+      "image": "bp-monitor.jpg",
+      "inStock": true,
+      "stockQuantity": 23,
+      "description": "Digital automatic blood pressure monitor with easy-to-read display and irregular heartbeat detector. Features one-touch operation and memory storage for two users.",
+      "features": [
+        "One-touch operation",
+        "Irregular heartbeat detection",
+        "90-reading memory",
+        "Dual-user capability",
+        "Large LCD display"
+      ],
+      "specifications": {
+        "cuffSize": "22-32cm",
+        "battery": "4 AA batteries",
+        "warranty": "2 years"
+      },
+      "isPrescription": false,
+      "onSale": true,
+      "rating": 4.3,
+      "reviewCount": 89,
+      "sku": "BP-MON-001"
+    },
+    {
+      "id": 3,
+      "name": "Diabetes Test Strips",
+      "genericName": "Glucose Test Strips",
+      "category": "diabetes-care",
+      "subcategory": "test-strips",
+      "price": 24.99,
+      "originalPrice": null,
+      "image": "test-strips.jpg",
+      "inStock": true,
+      "stockQuantity": 156,
+      "description": "Accurate glucose test strips for diabetes management. Compatible with most popular glucometers. Provides reliable results in just 5 seconds.",
+      "features": [
+        "Fast 5-second results",
+        "Small blood sample required",
+        "Wide compatibility",
+        "Quality guaranteed"
+      ],
+      "compatibility": [
+        "OneTouch Ultra",
+        "FreeStyle Lite",
+        "Accu-Chek Guide"
+      ],
+      "isPrescription": false,
+      "onSale": false,
+      "rating": 4.2,
+      "reviewCount": 234,
+      "sku": "GLU-STR-050"
+    },
+    {
+      "id": 4,
+      "name": "Vitamin C 1000mg",
+      "genericName": "Ascorbic Acid",
+      "category": "vitamins",
+      "subcategory": "vitamin-c",
+      "price": 15.99,
+      "originalPrice": 18.99,
+      "image": "vitamin-c.jpg",
+      "inStock": true,
+      "stockQuantity": 78,
+      "description": "High-potency Vitamin C supplements for immune support and antioxidant protection. Each tablet contains 1000mg of Vitamin C with rose hips for enhanced absorption.",
+      "features": [
+        "Immune system support",
+        "Powerful antioxidant",
+        "With rose hips",
+        "Vegetarian friendly"
+      ],
+      "dosage": "Take one tablet daily with food",
+      "isPrescription": false,
+      "onSale": true,
+      "rating": 4.6,
+      "reviewCount": 312,
+      "sku": "VIT-C-1000"
+    },
+    {
+      "id": 5,
+      "name": "Digital Thermometer",
+      "genericName": null,
+      "category": "medical-devices",
+      "subcategory": "thermometers",
+      "price": 19.99,
+      "originalPrice": 24.99,
+      "image": "thermometer.jpg",
+      "inStock": true,
+      "stockQuantity": 34,
+      "description": "Fast and accurate digital thermometer with easy-to-read display. Features fever alert, memory recall, and waterproof tip for easy cleaning.",
+      "features": [
+        "10-second reading",
+        "Fever alert",
+        "Last reading memory",
+        "Waterproof tip",
+        "Automatic shut-off"
+      ],
+      "isPrescription": false,
+      "onSale": true,
+      "rating": 4.4,
+      "reviewCount": 167,
+      "sku": "THERM-001"
+    }
+  ],
+  "categories": [
+    {
+      "id": "prescription",
+      "name": "Prescription Medications",
+      "description": "Prescription drugs requiring doctor's authorization",
+      "icon": "fas fa-prescription-bottle-alt"
+    },
+    {
+      "id": "otc",
+      "name": "Over-the-Counter",
+      "description": "Non-prescription medications and health products",
+      "icon": "fas fa-pills"
+    },
+    {
+      "id": "vitamins",
+      "name": "Vitamins & Supplements",
+      "description": "Nutritional supplements and vitamin products",
+      "icon": "fas fa-capsules"
+    },
+    {
+      "id": "personal-care",
+      "name": "Personal Care",
+      "description": "Personal hygiene and care products",
+      "icon": "fas fa-pump-soap"
+    },
+    {
+      "id": "medical-devices",
+      "name": "Medical Devices",
+      "description": "Home medical equipment and devices",
+      "icon": "fas fa-heartbeat"
+    },
+    {
+      "id": "first-aid",
+      "name": "First Aid",
+      "description": "First aid supplies and emergency care",
+      "icon": "fas fa-first-aid"
+    },
+    {
+      "id": "diabetes-care",
+      "name": "Diabetes Care",
+      "description": "Diabetes testing and management supplies",
+      "icon": "fas fa-syringe"
+    }
+  ]
+}

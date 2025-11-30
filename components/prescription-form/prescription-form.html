@@ -1,0 +1,85 @@
+<div class="prescription-form-container" data-form-type="{{type}}">
+    <form class="prescription-form" id="prescription-form-{{type}}">
+        <!-- Form Header -->
+        <div class="form-header">
+            <h3 class="form-title">{{title}}</h3>
+            <p class="form-description">{{description}}</p>
+        </div>
+
+        <!-- Progress Steps (for multi-step forms) -->
+        <div class="form-progress" id="form-progress-{{type}}" style="display: none;">
+            <div class="progress-steps">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Patient Info</div>
+                </div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Prescription Info</div>
+                </div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Pharmacy Info</div>
+                </div>
+                <div class="progress-step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-label">Review & Submit</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Steps Container -->
+        <div class="form-steps" id="form-steps-{{type}}">
+            <!-- Step content will be dynamically loaded -->
+        </div>
+
+        <!-- Form Actions -->
+        <div class="form-actions">
+            <button type="button" class="btn btn-outline form-prev" id="form-prev-{{type}}" style="display: none;">
+                <i class="fas fa-arrow-left"></i>
+                Previous
+            </button>
+            
+            <button type="button" class="btn btn-outline form-cancel" id="form-cancel-{{type}}">
+                Cancel
+            </button>
+            
+            <button type="button" class="btn btn-primary form-next" id="form-next-{{type}}">
+                Next
+                <i class="fas fa-arrow-right"></i>
+            </button>
+            
+            <button type="submit" class="btn btn-primary form-submit" id="form-submit-{{type}}" style="display: none;">
+                <i class="fas fa-paper-plane"></i>
+                Submit Prescription
+            </button>
+        </div>
+
+        <!-- Form Status -->
+        <div class="form-status" id="form-status-{{type}}" style="display: none;">
+            <div class="status-message">
+                <i class="fas fa-spinner fa-spin"></i>
+                <span class="status-text">Processing your request...</span>
+            </div>
+        </div>
+    </form>
+
+    <!-- Form Success Modal -->
+    <div class="form-success-modal" id="form-success-{{type}}" style="display: none;">
+        <div class="success-content">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="success-title">Success!</h3>
+            <p class="success-message" id="success-message-{{type}}"></p>
+            <div class="success-actions">
+                <button class="btn btn-primary success-close" data-form-type="{{type}}">
+                    Close
+                </button>
+                <button class="btn btn-outline success-another" data-form-type="{{type}}">
+                    Submit Another
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

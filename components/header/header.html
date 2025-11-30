@@ -1,0 +1,89 @@
+<link rel="stylesheet" href="components/header/header.css">
+<header class="main-header">
+    <div class="container">
+        <div class="header-content">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="#home" class="logo-link" data-page="home">
+                    <i class="fas fa-prescription-bottle-alt"></i>
+                    <span class="logo-text">One stop+</span>
+                </a>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link" data-page="home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#products" class="nav-link" data-page="products">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#prescriptions" class="nav-link" data-page="prescriptions">Prescriptions</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#health-info" class="nav-link" data-page="health-info">Health Info</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#patient-portal" class="nav-link" data-page="patient-portal">Patient Portal</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <!-- Search -->
+                <button class="icon-btn search-btn" id="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+
+                <!-- Cart -->
+                <button class="icon-btn cart-btn" id="cart-toggle">
+                    <i class="fas fa-shopping-cart"></i>
+                </button>
+
+                <!-- User Account -->
+                <div class="user-menu">
+                    <button class="icon-btn user-btn" id="user-toggle">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <div class="user-dropdown" id="user-dropdown">
+                        <a href="#login" class="dropdown-item">Login</a>
+                        <a href="#register" class="dropdown-item">Register</a>
+                        <div class="dropdown-divider"></div>
+                        <a href="#profile" class="dropdown-item">My Profile</a>
+                        <a href="#prescriptions" class="dropdown-item">My Prescriptions</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="icon-btn mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar" id="search-bar">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search medications, products...">
+                <button class="search-submit">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-nav">
+            <a href="#home" class="mobile-nav-link" data-page="home">Home</a>
+            <a href="#products" class="mobile-nav-link" data-page="products">Products</a>
+            <a href="#prescriptions" class="mobile-nav-link" data-page="prescriptions">Prescriptions</a>
+            <a href="#health-info" class="mobile-nav-link" data-page="health-info">Health Info</a>
+            <a href="#patient-portal" class="mobile-nav-link" data-page="patient-portal">Patient Portal</a>
+        </nav>
+    </div>
+	<script src="components/header/header.js"></script>
+</header>

@@ -1,0 +1,343 @@
+<section class="patient-portal-page">
+    <!-- Authentication Section -->
+    <div class="auth-section" id="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <!-- Login Form -->
+                <div class="auth-form" id="login-form">
+                    <div class="auth-header">
+                        <h2>Welcome Back</h2>
+                        <p>Sign in to your patient portal</p>
+                    </div>
+                    
+                    <form id="login-form-element">
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" required placeholder="your@email.com">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" required placeholder="Enter your password">
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="remember">
+                                <span class="checkmark"></span>
+                                Remember me
+                            </label>
+                            <a href="#forgot-password" class="forgot-password">Forgot password?</a>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Sign In
+                        </button>
+
+                        <div class="auth-divider">
+                            <span>Don't have an account?</span>
+                        </div>
+
+                        <button type="button" class="btn btn-outline btn-block" onclick="patientPortal.showRegisterForm()">
+                            Create Account
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Register Form -->
+                <div class="auth-form" id="register-form" style="display: none;">
+                    <div class="auth-header">
+                        <h2>Create Account</h2>
+                        <p>Join MediCare+ patient portal</p>
+                    </div>
+                    
+                    <form id="register-form-element">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">First Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Last Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Date of Birth</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Gender</label>
+                                <select class="form-control" required>
+                                    <option value="">Select</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                    <option value="prefer-not-to-say">Prefer not to say</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Create Password</label>
+                            <input type="password" class="form-control" required minlength="8">
+                            <div class="password-strength" id="password-strength">
+                                <div class="strength-bar"></div>
+                                <span class="strength-text">Weak</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" required>
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="terms" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="#terms">Terms of Service</a> and <a href="#privacy">Privacy Policy</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-user-plus"></i>
+                            Create Account
+                        </button>
+
+                        <div class="auth-divider">
+                            <span>Already have an account?</span>
+                        </div>
+
+                        <button type="button" class="btn btn-outline btn-block" onclick="patientPortal.showLoginForm()">
+                            Sign In
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Section (Initially Hidden) -->
+    <div class="dashboard-section" id="dashboard-section" style="display: none;">
+        <!-- Dashboard Header -->
+        <div class="dashboard-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="welcome-message">
+                        <h1>Welcome back, <span id="patient-name">John</span>!</h1>
+                        <p>Here's your health overview</p>
+                    </div>
+                    <div class="header-actions">
+                        <button class="btn btn-outline" onclick="patientPortal.syncData()">
+                            <i class="fas fa-sync-alt"></i>
+                            Sync Data
+                        </button>
+                        <button class="btn btn-primary" onclick="patientPortal.printRecords()">
+                            <i class="fas fa-print"></i>
+                            Print Records
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="quick-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-prescription-bottle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="active-rx-count">2</h3>
+                            <p>Active Prescriptions</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="upcoming-refills">1</h3>
+                            <p>Upcoming Refills</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="delivery-status">1</h3>
+                            <p>Pending Deliveries</p>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-comment-medical"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="unread-messages">0</h3>
+                            <p>Unread Messages</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Dashboard -->
+        <div class="dashboard-main">
+            <div class="container">
+                <div class="dashboard-layout">
+                    <!-- Main Content -->
+                    <div class="dashboard-content">
+                        <!-- Recent Activity -->
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h3>Recent Activity</h3>
+                                <a href="#view-all" class="view-all">View All</a>
+                            </div>
+                            <div class="card-body">
+                                <div class="activity-list" id="activity-list">
+                                    <!-- Activity items will be loaded here -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Health Summary -->
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h3>Health Summary</h3>
+                                <button class="btn btn-sm btn-outline" onclick="patientPortal.updateHealthInfo()">
+                                    Update Info
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <div class="health-summary">
+                                    <div class="health-metric">
+                                        <label>Blood Pressure</label>
+                                        <div class="metric-value" id="bp-value">120/80 mmHg</div>
+                                        <div class="metric-status normal">Normal</div>
+                                    </div>
+                                    <div class="health-metric">
+                                        <label>Cholesterol</label>
+                                        <div class="metric-value" id="cholesterol-value">180 mg/dL</div>
+                                        <div class="metric-status warning">Borderline High</div>
+                                    </div>
+                                    <div class="health-metric">
+                                        <label>Blood Sugar</label>
+                                        <div class="metric-value" id="sugar-value">95 mg/dL</div>
+                                        <div class="metric-status normal">Normal</div>
+                                    </div>
+                                    <div class="health-metric">
+                                        <label>BMI</label>
+                                        <div class="metric-value" id="bmi-value">24.2</div>
+                                        <div class="metric-status normal">Healthy</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="dashboard-sidebar">
+                        <!-- Profile Summary -->
+                        <div class="sidebar-card">
+                            <div class="profile-summary">
+                                <div class="profile-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="profile-info">
+                                    <h4 id="sidebar-patient-name">John Doe</h4>
+                                    <p>Member since 2023</p>
+                                    <div class="profile-status verified">
+                                        <i class="fas fa-check-circle"></i>
+                                        Verified Patient
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="profile-actions">
+                                <button class="btn btn-outline btn-sm" onclick="patientPortal.editProfile()">
+                                    Edit Profile
+                                </button>
+                                <button class="btn btn-outline btn-sm" onclick="patientPortal.logout()">
+                                    Sign Out
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="sidebar-card">
+                            <h4>Quick Actions</h4>
+                            <div class="quick-actions">
+                                <button class="quick-action" onclick="app.loadPage('prescriptions')">
+                                    <i class="fas fa-prescription-bottle"></i>
+                                    Refill Prescription
+                                </button>
+                                <button class="quick-action" onclick="initChat()">
+                                    <i class="fas fa-comment-medical"></i>
+                                    Message Pharmacist
+                                </button>
+                                <button class="quick-action" onclick="patientPortal.scheduleDelivery()">
+                                    <i class="fas fa-truck"></i>
+                                    Schedule Delivery
+                                </button>
+                                <button class="quick-action" onclick="patientPortal.viewRecords()">
+                                    <i class="fas fa-file-medical"></i>
+                                    View Medical Records
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Upcoming Appointments -->
+                        <div class="sidebar-card">
+                            <div class="card-header">
+                                <h4>Upcoming</h4>
+                                <a href="#view-all" class="view-all">View All</a>
+                            </div>
+                            <div class="upcoming-list">
+                                <div class="upcoming-item">
+                                    <div class="upcoming-icon">
+                                        <i class="fas fa-prescription-bottle"></i>
+                                    </div>
+                                    <div class="upcoming-info">
+                                        <strong>Refill Ready</strong>
+                                        <span>Lisinopril 10mg</span>
+                                    </div>
+                                    <div class="upcoming-time">Today</div>
+                                </div>
+                                <div class="upcoming-item">
+                                    <div class="upcoming-icon">
+                                        <i class="fas fa-truck"></i>
+                                    </div>
+                                    <div class="upcoming-info">
+                                        <strong>Delivery</strong>
+                                        <span>Scheduled</span>
+                                    </div>
+                                    <div class="upcoming-time">Tomorrow</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
